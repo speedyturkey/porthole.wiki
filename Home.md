@@ -2,6 +2,6 @@
 
 Welcome to the Porthole Wiki. This page includes general documentation for the Porthole reporting library.
 
-[Setup](Setup)
+[Configuration](Configuration)
 
 [Sample Code](Sample-Code)
